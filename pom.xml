@@ -9,52 +9,6 @@
 
     <description>Repositório com exemplos utilizando JUnit 5</description>
 
-    <url>https://github.com/willyancaetano/junit5-exemplos</url>
-
-    <licenses>
-        <license>
-            <name>MIT</name>
-            <url>https://spdx.org/licenses/MIT.html</url>
-            <distribution>repo</distribution>
-        </license>
-    </licenses>
-
-    <organization>
-        <name>Digital Innovation One</name>
-        <url>https://digitalinnovation.one</url>
-    </organization>
-
-    <scm>
-        <url>https://github.com/willyancaetano/junit5-exemplos</url>
-        <connection>git@github.com:willyancaetano/junit5-exemplos.git</connection>
-        <developerConnection>git@github.com:willyancaetano/junit5-exemplos.git</developerConnection>
-    </scm>
-
-    <issueManagement>
-        <system>Issues</system>
-        <url>https://github.com/willyancaetano/junit5-exemplos/issues</url>
-    </issueManagement>
-
-    <ciManagement>
-        <system>Pipelines</system>
-        <url>https://github.com/willyancaetano/junit5-exemplos/pipelines</url>
-    </ciManagement>
-
-    <developers>
-        <developer>
-            <id>willyancaetano</id>
-            <email>willyancaetano775@gmail.com</email>
-            <name>Willyan Guimarães Caetano</name>
-            <organization>Digital Innovation One</organization>
-            <organizationUrl>https://digitalinnovation.one</organizationUrl>
-            <roles>
-                <role>architect</role>
-                <role>developer</role>
-            </roles>
-            <timezone>America/Sao_Paulo</timezone>
-        </developer>
-    </developers>
-
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <main.class>one.digitalinnovation.junit.HelloWorld</main.class>
