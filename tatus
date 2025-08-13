@@ -1,0 +1,5 @@
+[33m1443a58[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m refactor: remove todas as referências pessoais e limpa o projeto - Remove cabeçalhos de licença MIT com informações de autores - Altera packages de com.github.luizmalta.junit para com.github.junit - Remove referências a 'willyancaetano' e 'luizmalta' de todos os arquivos - Limpa pom.xml removendo URLs do GitHub e informações de desenvolvedor - Atualiza module-info.java para usar nome genérico - Mantém toda funcionalidade do projeto intacta
+[33m01e024c[m[33m ([m[1;31mupstream/master[m[33m, [m[1;31mupstream/HEAD[m[33m)[m change: improve tests and fixes
+[33m8ea7755[m fix: fix name package and fix module-info
+[33m0431d35[m refac: rename packages and add link to configurations md
+[33m4987229[m feat: remove .idea and add new test
